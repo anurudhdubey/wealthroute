@@ -179,3 +179,5 @@ FIRE Corpus = Future Annual Expense × FIRE Multiple
 
 Expenses are adjusted for inflation each year before calculating target.
 """)
+st.markdown("---")
+st.caption("WealthRoute – Financial Freedom Planner | Educational use only. Not financial advice.")
